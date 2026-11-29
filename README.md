@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sai Bhaskar Veduruparthi 👋</h1>
 
 <p align="center">
-  <b>SAP Technical Consultant · Full-stack Developer · Building with Generative AI</b><br>
+  <b>Associate Consultant @ Yash Technologies Pvt Ltd · Full-stack Developer · Building with Generative AI</b><br>
   Hyderabad, India
 </p>
 
@@ -63,14 +63,11 @@ The backend reads live data from **SAP ERP over RFC (PyRFC)** using custom funct
 Weekly timesheets, project allocations and team utilization dashboards, with historical report import and **scheduled email reports and reminders**.
 `Angular 20` `Tailwind CSS` `Flask` `MySQL` `Flask-Mail` `APScheduler`
 
-### 🎓 SAP Fiori & UI5 sandbox
-A learning playground for SAPUI5: XML views, controllers and dynamic `sap.m` controls, run with UI5 Tooling.
-`SAPUI5` `JavaScript`
 
 ## What I enjoy
 
-Connecting SAP systems to modern web apps, and adding AI where it saves people real time: finding the right past solution, writing the first draft, and flagging what needs a human look.
+Building modern web apps and adding AI where it saves people real time: finding the right past solution, writing the first draft, and flagging what needs a human look.
 
 ---
 
-<p align="center"><i>Open to conversations about SAP BTP, full-stack development and Generative AI.</i></p>
+<p align="center"><i>Open to conversations about SAP, Full-stack development and Generative AI.</i></p>
