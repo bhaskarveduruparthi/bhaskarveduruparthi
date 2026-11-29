@@ -17,7 +17,7 @@
 
 ## About me
 
-- 💼 **SAP Technical Consultant at YASH Technologies** with ~3 years of experience delivering enterprise applications
+- 💼 **Associate Consultant at YASH Technologies** with ~3 years of experience delivering enterprise applications
 - 🧩 Work across **SAP Fiori / UI5, ABAP, File Lifecycle Management (FLM), SAP BTP and Integration Suite**
 - 🛠️ Build **full-stack web apps** end to end with **Angular + PrimeNG** on the front and **Flask + MySQL** on the back
 - 🤖 Bring **Generative AI** into business apps: RAG over company knowledge, LLM-written job descriptions, AI-scored candidates and AI-generated exam questions
