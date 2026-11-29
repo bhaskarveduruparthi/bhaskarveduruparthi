@@ -21,7 +21,7 @@
 - 🧩 Work across **SAP Fiori / UI5, ABAP, File Lifecycle Management (FLM), SAP BTP**
 - 🛠️ Build **full-stack web apps** end to end with **Angular + PrimeNG** on the front and **Flask + MySQL** on the back
 - 🤖 Bring **Generative AI** into business apps: RAG over company knowledge, LLM-written job descriptions, AI-scored candidates and AI-generated exam questions
-- 🏆 **YASH Star Achiever Award (2024)** for delivering production-grade enterprise applications
+- 🏆 **YASH SuperStar Award (2026)** & **YASH Star Achiever Award (2024)** for delivering production-grade enterprise applications
 - 🌱 Currently growing toward a **Generative AI Engineer** role
 
 ## Tech stack
